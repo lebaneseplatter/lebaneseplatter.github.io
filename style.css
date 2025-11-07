@@ -1,0 +1,158 @@
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background-image: url("https://i.pinimg.com/736x/05/f3/9f/05f39f416092c43849d7709f842c3ed9.jpg");
+  /* background-position: center; */
+  /* background-size: cover; */
+  /* background-color: #909090; */
+}
+
+#profilePic {
+  display: flex;
+  justify-content: left;
+  align-items: normal;
+  height: 30px;
+  gap: 16px;
+}
+#profilePic span {
+  color: #DADED8;
+  text-align: left;
+  font-size: medium;
+  font-family: "Times New Roman", Times, serif;
+  padding-left: 5px;
+  padding-top: 6px;
+}
+#profilePic img {
+  border-radius: 18px;
+}
+#heading {
+  color: #829cc3;
+  text-align: center;
+  font-family: Poiret One;
+  font-size: xx-large;
+}
+#subheading {
+  color: #DADED8;
+  text-align: center;
+  font-family: Poiret One;
+  font-size: xx-large;
+}
+
+#images {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  font-size: xx-large;
+  text-align: center;
+  
+}
+#images img {
+  border-radius: 20px;
+}
+
+#images p {
+  color: #DADED8;
+  font-family: Poiret One;
+  font-weight: 800;
+}
+#gametext img,
+#movietext img,
+#booktext img {
+  margin-bottom: 30px;
+  border-radius: 20px;
+  /* overflow: hidden; */
+  transition: all ease 0.2s;
+}
+#gametext img:hover,
+#movietext img:hover,
+#booktext img:hover {
+  scale: 1.1;
+  box-shadow: 3px 3px 30px rgb(252, 252, 252);
+}
+
+#gamedisplayimage img {
+  border-radius: 30px;
+  height: 200px;
+  float: right;
+  margin-right: 100px;
+}
+#gamelist {
+  font-family: comfortaa;
+  color: #DADED8;
+}
+
+#gamelist a {
+  text-decoration: underline;
+  color: #DADED8;
+  font-weight: 600;
+}
+#gamelist p {
+  color: rgba(218,222,216, 0.6);
+  margin-top: 5px;
+}
+#list_items_game {
+  display: flex;
+  align-items: center;
+  height: 300px;
+  font-size: large;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+#movielist {
+  font-family: comfortaa;
+  color: #DADED8;
+}
+#moviedisplayimage img {
+  border-radius: 30px;
+  height: 200px;
+  float: left;
+  margin-top: 30px;
+  margin-right: 100px;
+  margin-left: 100px;
+}
+
+#movielist a {
+  text-decoration: underline;
+  color: #DADED8;
+  font-weight: 600;
+}
+#mmovielist p {
+  color: rgba(218,222,216, 0.6);
+  margin-top: 5px;
+}
+#list_items_movies {
+  font-size: large;
+  margin-top: 200px;
+  margin-bottom: 100px;
+}
+
+#bookdisplayimage img {
+  border-radius: 30px;
+  height: 200px;
+  float: right;
+  margin-right: 100px;
+}
+#booklist {
+  font-family: comfortaa;
+  color: #DADED8;
+}
+
+#booklist a {
+  text-decoration: underline;
+  color: #DADED8;
+  font-weight: 600;
+}
+#booklist p {
+  color: rgba(218,222,216, 0.6);
+  margin-top: 5px;
+}
+#list_items_book {
+  display: flex;
+  align-items: center;
+  height: 300px;
+  font-size: large;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
